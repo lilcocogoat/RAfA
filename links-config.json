@@ -1,5 +1,16 @@
 {
+  "config_version": 2,
   "discord_url": "https://discord.gg/JQbbeMxNhD",
   "patreon_url": "https://www.patreon.com/LilCocogoat",
-  "uncensored_post_url": "https://www.patreon.com/LilCocogoat/posts/cowgirl-update-174188489"
+  "uncensored_post_url": "https://www.patreon.com/LilCocogoat/posts/cowgirl-update-174188489",
+  "links": {
+    "discord": "https://discord.gg/JQbbeMxNhD",
+    "patreon": "https://www.patreon.com/LilCocogoat",
+    "x": "https://x.com/LilCocogoat",
+    "itch": "https://lilcocogoat.itch.io/",
+    "uncensored_post": "https://www.patreon.com/LilCocogoat/posts/cowgirl-update-174188489"
+  },
+  "releases": {
+    "pose_thighjob": { "release_utc": "2026-12-16T12:00:00Z" }
+  }
 }
