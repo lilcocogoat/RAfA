@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "type": "banner",
+  "title": "DEBUG banner",
+  "text": "If you can read this, remote news works.",
+  "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/debug_banner.jpg",
+  "link": "discord",
+  "text_side": "left",
+  "audience": "both"
+}
