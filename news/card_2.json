@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "type": "countdown",
+  "title": "Thighjob unlocks soon",
+  "text": "Free for everyone on Dec 16, supporters get it now.",
+  "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/countdown.jpg",
+  "link": "patreon",
+  "text_side": "right",
+  "end_utc": "2026-12-16T12:00:00Z",
+  "audience": "demo"
+}
