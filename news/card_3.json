@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "type": "banner",
+  "title": "New outfits!",
+  "text": "Bunny suit, fishnets, paper bag and more.",
+  "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/outfits.jpg",
+  "link": "patreon",
+  "text_side": "left",
+  "audience": "both"
+}
