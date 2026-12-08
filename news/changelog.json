@@ -1,10 +1,126 @@
 {
   "schema": 1,
-  "type": "banner",
-  "title": "DEBUG banner",
-  "text": "If you can read this, remote news works.",
-  "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/debug_banner.jpg",
-  "link": "discord",
-  "text_side": "left",
-  "audience": "both"
+  "versions": [
+    {
+      "version": "Alpha 12",
+      "title": "Organic Update",
+      "date": "Dec 9, 2026",
+      "lines": [
+        "Added New Pose: Thighjob",
+        "Added New System: Interactive Tutorial",
+        "Added New System: Soft Body Deformation Physics",
+        "Added New System: Ambient Occlusion",
+        "Added New System: Character Breathing (Visible Chest and Abdomen Movement)",
+        "Added New System: Character Reactions (Early Prototype)",
+        "Added New System: Clothing-Dependent Breast Physics",
+        "Added New Option: Fullscreen, Window Resizing and Repositioning",
+        "Added New Clothing: Paper Bag",
+        "Added New Clothing: Bunny Ears",
+        "Added New Clothing: Bunny Suit",
+        "Added New Clothing: Thigh Highs",
+        "Added New Clothing: Fishnet Thigh Highs",
+        "Added New Clothing: Baggy Socks",
+        "Improved: Camera (The Character Holds the Camera, Naturally Part of the World)",
+        "Improved: Character Animation (Adaptive Elbows, Shoulders, Torso, Head and Eyes)",
+        "Improved: Performance (Character Animation and Overall, ~80 FPS at Max Settings on Galaxy A16)",
+        "Reworked: UI (Complete Redesign)",
+        "Reworked: Cowgirl Pose (Major Visual Improvements)",
+        "Reworked: Interaction System",
+        "Fixed: Character Sounds Playing Twice",
+        "Fixed: Sudden Jittering When Switching Poses",
+        "Fixed: Camera Flying Outside the Map",
+        "Known Issue: Climax Not Implemented Yet"
+      ]
+    },
+    {
+      "version": "Alpha 11",
+      "title": "Interaction Engine 2.0",
+      "date": "Nov 2, 2026",
+      "lines": [
+        "Added New Pose: Cowgirl",
+        "Added New System: Pose Creator (Faster Pose Creation and Future Mod Support)",
+        "Added New System: Ambient Music (8 Tracks Available)",
+        "Added New Clothing: Bikini",
+        "Added New Clothing: Pumpkin Helmet",
+        "Added New Clothing: Pumpkin Hat",
+        "Reworked: Character Model (New Model, Textures and Better Skinning)",
+        "Reworked: Clothing (New Models, Textures, etc)",
+        "Reworked: Camera (Full 360° Rotation)",
+        "Reworked: Controls (Mobile)",
+        "Reworked: Interaction Engine (Fully in C++)",
+        "Reworked: Collision Solvers",
+        "Reworked: Inverse Kinematics Solvers",
+        "Reworked: Interior (New Models, Textures, etc)"
+      ]
+    },
+    {
+      "version": "Alpha 10",
+      "title": "Adjusting with Color Update",
+      "date": "Aug 1, 2026",
+      "lines": [
+        "Added New System: Pose Adjustment (Rotate Head, Move Legs and Feet)",
+        "Added New Clothing: Nipple Tape",
+        "Added New Clothing: Pussy Tape",
+        "Added New Clothing: Socks",
+        "Added New Option: Color Sliders (Clothing)",
+        "Improved: Performance (20% Boost)",
+        "Reworked: UI (Clothing)",
+        "Reworked: Graphics (Higher Dynamic Range)"
+      ]
+    },
+    {
+      "version": "Alpha 9",
+      "title": "Graphics and Interior Update Part 1",
+      "date": "Jul 4, 2026",
+      "lines": [
+        "Added New System: Dynamic Lighting",
+        "Added New Clothing: Sports Bra",
+        "Added New Clothing: Stockings",
+        "Added Interaction: Nipples (Missionary Pose)",
+        "Added New Option: Change Time of Day",
+        "Added New Tab: Clothing",
+        "Added New Location: Couch",
+        "Improved: Interaction Collision (Reduced Limb Clipping)",
+        "Added New Option: Focus Toggle (Switch Between Camera and Interaction Focus)",
+        "Reworked: Graphics (Gradient Shading, Ambient Occlusion and Improved Materials)",
+        "Improved: Physics (Breast)"
+      ]
+    },
+    {
+      "version": "Alpha 8",
+      "title": "Sounds and Expressions Update",
+      "date": "May 7, 2026",
+      "lines": [
+        "Added New System: Character Sounds and 3D Environmental Audio",
+        "Added New System: Character Arousal (Moans, Trembling and Orgasm)",
+        "Added New Reaction: Cumming",
+        "Added New Option: Hide / Show UI",
+        "Improved: Interaction Details (Labia Response to Finger Movements)",
+        "Reworked: UI (Layout)"
+      ]
+    },
+    {
+      "version": "Alpha 6",
+      "title": "Mobile Compatibility Update",
+      "date": "Mar 9, 2026",
+      "lines": [
+        "New Platform Support: Android",
+        "Added New System: Camera Free Movement and Rotation",
+        "Added New System: Fake Ambient Occlusion",
+        "Added New Clothing: Shirt",
+        "Improved: Cel Shading",
+        "Improved: Interaction (Less Inputlaggy and Stability)"
+      ]
+    },
+    {
+      "version": "Alpha 5",
+      "title": "First Release",
+      "date": "Jan 28, 2026",
+      "lines": [
+        "Added New Pose: Missionary",
+        "Added New Interaction: clitoris, vagina, breasts, tongue",
+        "Added New System: Clothing Interaction (Panties Only Prototype)"
+      ]
+    }
+  ]
 }
