@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "type": "progress",
+  "title": "Help shape the game",
+  "text": "The game is still in its early stages. Your feedback helps shape its future!",
+  "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/goal.jpg",
+  "link": "discord",
+  "progress": { "current": 53, "goal": 75, "label": "patrons" },
+  "audience": "both"
+}
