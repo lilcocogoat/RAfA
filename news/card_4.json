@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "type": "progress",
-  "title": "Help shape the game",
-  "text": "The game is still in its early stages. Your feedback helps shape its future!",
-  "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/goal.jpg",
-  "link": "discord",
-  "progress": { "current": 53, "goal": 75, "label": "patrons" },
+  "type": "banner",
+  "title": "Help the game grow",
+  "text": "Share it, rate it on itch and post your clips. It helps more than you think!",
+  "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/apptile_icon.png",
+  "link": "",
+  "text_side": "left",
   "audience": "both"
 }
