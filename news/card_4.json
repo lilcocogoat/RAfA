@@ -2,9 +2,9 @@
   "schema": 1,
   "type": "banner",
   "title": "Help Rated A for Adorable grow",
-  "text": "Share it, rate it on itch and post your clips. It helps more than you think!",
+  "text": "Rate it on itch, share it and post your clips. It helps more than you think!",
   "image": "https://raw.githubusercontent.com/lilcocogoat/RAfA/main/news/images/HelpShape.png",
-  "link": "",
+  "link": "https://lilcocogoat.itch.io/rated-a-for-adorable/rate",
   "text_side": "left",
   "audience": "both"
 }
